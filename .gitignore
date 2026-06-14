@@ -3,12 +3,12 @@
 .vscode/
 .cache/
 .idea/
+.zed/
 Binaries/
 cmake-build-debug-visual-studio/
 build/
 Resources/Models/
 Resources/EnvMaps/
-Assets/
 
 # Files
 *.vcxproj
@@ -16,5 +16,9 @@ Assets/
 *.vcxproj.filters
 *.sln
 *.log
+*.o
+*.rc
+*.code-workspace
+compile_commands.json
 Makefile
 tok.txt
